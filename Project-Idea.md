@@ -1,7 +1,7 @@
-# Welcome to the zeus wiki!
+# Welcome to the Zeus wiki!
 
 ## Ideation
-
+Develop a video playing website using microservices architecture providing the user with functionalities to log in, browse the videos, play a video and suggest a list of videos
 
 ## Planning to use below technologies:
 
