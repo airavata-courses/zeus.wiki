@@ -11,7 +11,7 @@
 
 ## Highlevel Overview/ Napkin diagram
 
-
+![](https://github.com/airavata-courses/zeus/blob/master/Architecture.png)
 
 ## User Stories
 
