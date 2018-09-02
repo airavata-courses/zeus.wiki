@@ -1,2 +1,10 @@
-Welcome to the zeus wiki!
+# Welcome to the zeus wiki!
+
+## Ideation
+
+
+
+
+
+
 
