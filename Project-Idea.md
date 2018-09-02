@@ -5,9 +5,9 @@
 
 ## Planning to use below technologies:
 
-1)Node 
-2)Java
-3)Python
+1)NodeJS 
+2)Java(SpringBoot)
+3)Python/Flask
 
 ## Highlevel Overview/ Napkin diagram
 
