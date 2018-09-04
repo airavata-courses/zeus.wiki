@@ -8,31 +8,22 @@ Develop a video playing website using microservices architecture providing the u
 1)NodeJS 
 2)Java(SpringBoot)
 3)Python/Flask
+4)MySQL Database
 
-## Highlevel Overview/ Napkin diagram
+## High level Overview/ Napkin diagram
 
 ![](https://github.com/airavata-courses/zeus/blob/master/Architecture.png)
 
 ## User Stories
+1) Develop a login screen such that the user interacts with the web interface and logs in
+2) If the user is not registered, in order to interact with the system, he needs to create an account for himself to keep track of his activity and suggest things accordingly
+3) Once the user logs in he is provided with a search bar, to search videos through the repository, and a list of recommended videos
+4) Once the user finds the video in repository he selects the video and can start playing the video
 
-1) Database Setup
-    * Installation of MySQL
-    * Creation of DB tables
-    * UserTable (ID,Email,Password) - used for the user to login
-      VideoTable (ID,Link,Name,Description,UploadedBy_userid) - used to search the videos
-      CategoryTable(ID,ID_Video,Category) - used by the video table 
-      UserPreferences(ID,ID_Category,Category) - entries are created on backend.Used to display recommended videos
-2) Screens
-    * Login screen
-    * Signup screen
-    * Homepage screen
-    * video playing- 2nd level screen  
-
-Yet to decide on the languages
 
 ## Value proposition
 
-We want to incorporate and learn the advantages of developing an application based on microservices architecture instead of traditional monolithic architecture
+We want to incorporate and learn the advantages of developing an application based on microservices architecture instead of traditional monolithic architecture into this system
 
 
 
