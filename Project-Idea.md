@@ -1,14 +1,17 @@
 # Welcome to the Zeus wiki!
 
 ## Ideation
-Develop a video playing website using microservices architecture providing the user with functionalities to log in, browse the videos, play a video and suggest a list of videos
+The main idea of the project is to develop a video playing website using microservice architecture providing the user with functionalities to log in, display all videos from the repository, search for a video, play a video and suggest a list of videos
 
 ## Planning to use below technologies:
+Develop each of the functionality in this website using below technologies
 
 1)NodeJS 
 2)Java(SpringBoot)
-3)Python/Flask
+3)Python Flask
 4)MySQL Database
+
+All of the microservices communicate via REST API
 
 ## High level Overview/ Napkin diagram
 
