@@ -1,5 +1,24 @@
 Below are the steps we are following to build this project
 
-Step 1) Download and install MySQL Server
-Step 2) Download and install MySQL Workbench
-Step 3) Create a schema and the required tables with the data or import the schema uploaded
+Step 1) clone the repository as
+        git clone https://github.com/airavata-courses/zeus.git
+Step 2) navigate to the cloned repository
+        cd zeus
+Step 3) perform git pull from https://github.com/airavata-courses/zeus.git
+        git pull --all
+Step 4) checkout the branch
+        git branch -a
+        git checkout remotes/origin/devbranch_assgn1
+Step 5) Import Java_Spring_Ms folder to eclipse
+        modify application.properties file to point to MySQL user root 
+        run the project as Java Application
+Step 6) Open the folder pyton_flask_ms in pyCharm(any editor of choice or from the terminal)
+        run pip install -r requirements.txt to install all the dependancies
+        modify server.py to point to proper database root user
+Step 7) Open the folder noderest_controller
+        modify app.js to point to proper database root user
+        run the command npm install
+Step 8) Open the folder node_express_ms
+        modify app.js to point to proper database root user
+        run the command npm install
+Step 9) Open the webbrowser and hit the url localhost:3001/login
