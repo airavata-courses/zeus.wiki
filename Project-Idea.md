@@ -15,14 +15,12 @@ All of the microservices communicate via REST API
 
 ## High level Overview/ Napkin diagram
 
-![](https://github.com/airavata-courses/zeus/blob/master/Architecture.png)
+![](https://github.com/airavata-courses/zeus/blob/master/napkin_diagram.jpg)
 
 ## User Stories
-1) Develop a login screen such that the user interacts with the web interface and logs in
-2) If the user is not registered, in order to interact with the system, he needs to create an account for himself to keep track of his activity and suggest things accordingly
-3) Once the user logs in he is provided with a search bar, to search videos through the repository, and a list of recommended videos
-4) Once the user finds the video in repository he selects the video and can start playing the video
-
+1) As a user, I want to login to the website and select a video from the list of videos
+2) As a user, I want to search through the repository for a video
+3) As a user, I want to check out the list of videos that are recommended to me based on my preferences.
 
 ## Value proposition
 
