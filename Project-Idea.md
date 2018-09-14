@@ -1,6 +1,6 @@
 # Welcome to the Zeus wiki!
 
-## Ideation
+## Idea
 The main idea of the project is to develop a video playing website using microservice architecture providing the user with functionalities to log in, display all videos from the repository, search for a video, play a video and suggest a list of videos
 
 ## Planning to use below technologies:
