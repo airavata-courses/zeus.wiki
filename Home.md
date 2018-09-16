@@ -1,5 +1,9 @@
 # Welcome to the zeus wiki!
 
-ZeusTube is a video playing website built using Microservice architecture. The Microservices are written in Java/Spring Boot, Python/Flask, Node/Express. The orchestrator is another Node/Express application which consumes the web services exposed by the above microservices.
+Project Wiki for Zeus Team.
 
-[Installation - Assignment1](https://github.com/airavata-courses/zeus/wiki/Assignment1)
+* [Project Overview](https://github.com/airavata-courses/zeus/wiki/Project-Idea)
+
+* [Architecture Diagram](https://github.com/airavata-courses/zeus/wiki/Architecture)
+
+* [Installation - Assignment1](https://github.com/airavata-courses/zeus/wiki/Assignment1)
