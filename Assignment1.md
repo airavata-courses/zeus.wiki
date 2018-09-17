@@ -1,6 +1,7 @@
 # Steps to start the application
 
-## Install Steps
+![](https://api.travis-ci.org/airavata-courses/zeus.svg?branch=devbranch_assgn1)
+# Install Steps
 
 ### Clone the repo and check out the branch > devbranch_assgn1
 
