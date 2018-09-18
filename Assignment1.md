@@ -18,7 +18,9 @@
          modify application.properties file to point to MySQL user root 
          run the project as Java Application
 ### Step 6) Open the folder pyton_flask_ms in pyCharm(any editor of choice or from the terminal)
+         
          run virtualenv venv
+         run source bin/activate
          run pip install -r requirements.txt to install all the dependencies
         
 ### Step 7) Open the folder noderest_controller
