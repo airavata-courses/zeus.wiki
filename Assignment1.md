@@ -14,18 +14,19 @@
 ### Step 4) check out the branch
          git branch -a
          git checkout remotes/origin/devbranch_assgn1
-### Step 5) Import Java_Spring_Ms folder to eclipse
+### Step 5) Open the folder noderest_controller
+          update constants.js
+          run the command npm install
+### Step 6) Open the folder node_express_ms
+         
+        run the command npm install
+### Step 7) Import Java_Spring_Ms folder to eclipse
          run the project as Java Application (JavaSpringBootApplication.java)
-### Step 6) Open the folder pyton_flask_ms in pyCharm(any editor of choice or from the terminal)
+### Step 8) Open the folder pyton_flask_ms in pyCharm(any editor of choice or from the terminal)
          
          run virtualenv venv
          run source bin/activate
          run pip install -r requirements.txt to install all the dependencies
         
-### Step 7) Open the folder noderest_controller
-          update constants.js
-          run the command npm install
-### Step 8) Open the folder node_express_ms
-         
-        run the command npm install
+
 ### Step 9) Open the web browser and hit the URL localhost:3001/login
