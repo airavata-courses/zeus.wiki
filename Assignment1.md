@@ -45,7 +45,21 @@
     check1: Now if you hit localhost:3001, it should display login page
 
 ### To bring SpringMicroService up
-    Launch eclipse
+    Download and install maven
+    check it by: mvn --version
+    installation instructions for Mac
+    sudo mv /Users/haritha/Downloads/apache-maven-3.5.4/ /Users/haritha/
+    export M2_HOME=/Users/haritha/apache-maven-3.5.4/
+    export PATH=$PATH:/Users/haritha/apache-maven-3.5.4/bin/
+    mvn --version
+
+    cd zeus/Java_Spring_Ms
+    mvn clean install
+    cd target
+    java -jar Java_Spring_Ms-0.0.1-SNAPSHOT.jar
+
+
+
 ### To bring PythonMicroService up
     cd PythonFlaskWork/zeus/
     virtualenv venv
