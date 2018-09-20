@@ -15,7 +15,7 @@
          git branch -a
          git checkout remotes/origin/devbranch_assgn1
 ### Step 5) Import Java_Spring_Ms folder to eclipse
-         modify application.properties file to point to MySQL user root 
+         
          run the project as Java Application
 ### Step 6) Open the folder pyton_flask_ms in pyCharm(any editor of choice or from the terminal)
          
