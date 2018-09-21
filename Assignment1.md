@@ -26,7 +26,7 @@
 ### Open your webbrowser and enter 
     `localhost:3001`
 
-# Without downloading the script: Follow the below steps
+# Manual Way - without downloading the script: Follow the below steps
 -------------------------------------------------------------------------------------------------
 ### Create a directory on your desktop
     mkdir MILESTONE1
