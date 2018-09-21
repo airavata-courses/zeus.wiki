@@ -23,8 +23,10 @@
     update username and password with your Mysql user and password
 ### Run the below script file
    `./Run-Micorservices.sh`
+### Open your webbrowser and enter 
+    `localhost:3001`
 
-
+# Without downloading the script: Follow the below steps
 -------------------------------------------------------------------------------------------------
 ### Create a directory on your desktop
     mkdir MILESTONE1
@@ -36,24 +38,21 @@
     mkdir PythonFlaskWork
 ### Navigate to each directory and checkout respective branches
     cd NodeControllerWork
-    git clone https://github.com/airavata-courses/zeus.git
+    git clone -b dev_node_controller https://github.com/airavata-courses/zeus.git
     cd zeus
-    git checkout remotes/origin/dev_node_controller
-
+    
     cd ../../NodeExpressWork/ 
-    git clone https://github.com/airavata-courses/zeus.git
+    git clone -b devbranch_node_express_ms https://github.com/airavata-courses/zeus.git
     cd zeus
-    git checkout remotes/origin/devbranch_node_express_ms
-
+    
     cd ../../SpringBootWork/
-    git clone https://github.com/airavata-courses/zeus.git
+    git clone -b dev_aravind https://github.com/airavata-courses/zeus.git
     cd zeus
-    git checkout remotes/origin/dev_aravind
-
+    
     cd ../../PythonFlaskWork/
-    git clone https://github.com/airavata-courses/zeus.git
+    git clone -b python_flask_ms https://github.com/airavata-courses/zeus.git
     cd zeus
-    git checkout remotes/origin/python_flask_ms
+    
 
 ### Now we need to run each microservice
 ### To bring NodeController up 
