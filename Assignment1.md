@@ -2,24 +2,27 @@
 
 ![](https://api.travis-ci.org/airavata-courses/zeus.svg?branch=devbranch_assgn1)
 # Install Steps
-1) create a test directory and navigate to it
-   mkdir test
-   cd test
-2) clone the repo into it
-   git clone -b releasebranch1_assgn1 https://github.com/airavata-courses/zeus.git
-3) cd zeus/scripts
-4) chmod u+x */*
-5) ./GetProject.sh
-6) Open constants.js at the below location /zeus/scripts/CompleteProject/NodeRestController/zeus/noderest_controller/constants.js
-7) update username and password with your Mysql user and password
-8) ./Run-Micorservices.sh 
-
+## PreRequisites
+   * Install Maven
+   * Install MySQL and configure root user and password
+   * Install Node
+   * Install Python 3, virtualenv
    
-
-
-
-
-
+### create a test directory and navigate to it
+    mkdir test
+    cd test
+### clone the repo into it and navigate to scripts directory
+   `git clone -b releasebranch1_assgn1 https://github.com/airavata-courses/zeus.git`
+   `cd zeus/scripts`
+### change the permission to execute scripts 
+   `chmod u+x */*`
+### Run the file
+   `./GetProject.sh`
+### Open constants.js at the below location and update MySql User and Password 
+    /zeus/scripts/CompleteProject/NodeRestController/zeus/noderest_controller/constants.js
+    update username and password with your Mysql user and password
+### Run the below script file
+   `./Run-Micorservices.sh`
 
 
 -------------------------------------------------------------------------------------------------
