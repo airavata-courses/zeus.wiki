@@ -2,6 +2,27 @@
 
 ![](https://api.travis-ci.org/airavata-courses/zeus.svg?branch=devbranch_assgn1)
 # Install Steps
+1) create a test directory and navigate to it
+   mkdir test
+   cd test
+2) clone the repo into it
+   git clone -b releasebranch1_assgn1 https://github.com/airavata-courses/zeus.git
+3) cd zeus/scripts
+4) chmod u+x */*
+5) ./GetProject.sh
+6) Open constants.js at the below location /zeus/scripts/CompleteProject/NodeRestController/zeus/noderest_controller/constants.js
+7) update username and password with your Mysql user and password
+8) ./Run-Micorservices.sh 
+
+   
+
+
+
+
+
+
+
+-------------------------------------------------------------------------------------------------
 ### Create a directory on your desktop
     mkdir MILESTONE1
     cd MILESTONE1
