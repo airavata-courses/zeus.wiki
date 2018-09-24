@@ -16,7 +16,7 @@
    `cd zeus/scripts`
 ### change the permission to execute scripts 
    `chmod u+x */*`
-### Run the file. This will pull all the branches to your local.
+### Run the file. This will pull all the branches to your local
    `./GetProject.sh`
 ### Open constants.js at the below location and update MySql User and Password 
     /zeus/scripts/CompleteProject/NodeRestController/zeus/noderest_controller/constants.js
