@@ -6,4 +6,4 @@ Project Wiki for Zeus Team.
 
 * [Architecture Diagram](https://github.com/airavata-courses/zeus/wiki/Architecture)
 
-* [Installation - Assignment1](https://github.com/airavata-courses/zeus/wiki/Assignment1)
+* [InstallationGuide - Assignment1](https://github.com/airavata-courses/zeus/wiki/Assignment1)
