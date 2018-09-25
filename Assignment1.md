@@ -3,11 +3,12 @@
 ![](https://api.travis-ci.org/airavata-courses/zeus.svg?branch=devbranch_assgn1)
 # Install Steps
 ## PreRequisites
-   * Install Maven.
-   * Install MySQL and configure root user and password
-   * Install Node and npm
-   * Install Python 3, virtualenv
-   
+    * Install Maven.
+    * Install MySQL and configure root user and password
+    * Install Node and npm
+    * Install Python 3, virtualenv
+    * Install Java 8.(Tested only on Java 8)
+
 ### create a test directory and navigate to it
     mkdir test
     cd test
