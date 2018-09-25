@@ -2,28 +2,30 @@
 
 ![](https://api.travis-ci.org/airavata-courses/zeus.svg?branch=devbranch_assgn1)
 # Install Steps
-## PreRequisites
-    * Install Maven.
-    * Install MySQL and configure root user and password
+## PreRequisites and Tested using following versions.
+    * Install Maven.(3.5.4)
+    * Install MySQL8 and configure root user and password(using nativesql password)
     * Install Node and npm
     * Install Python 3, virtualenv
-    * Install Java 8.(Tested only on Java 8)
+    * Install Java 8
 
-### create a test directory and navigate to it
-    mkdir test
-    cd test
 ### clone the repo into it and navigate to the scripts directory
    `git clone -b releasebranch1_assgn1 https://github.com/airavata-courses/zeus.git`
    `cd zeus/scripts`
+
 ### change the permission to execute scripts 
    `chmod u+x */*`
+
 ### Run the file. This will pull all the branches to your local
    `./GetProject.sh`
+
 ### Open constants.js at the below location and update MySql User and Password 
     /zeus/scripts/CompleteProject/NodeRestController/zeus/noderest_controller/constants.js
     update username and password with your Mysql username and password to do the initial data load.
+
 ### Run the below script file
    `./Run-Micorservices.sh`
+
 ### Open your webbrowser and enter 
     `localhost:3001`
 
