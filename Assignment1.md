@@ -3,7 +3,7 @@
 ![](https://api.travis-ci.org/airavata-courses/zeus.svg?branch=devbranch_assgn1)
 # Install Steps
 ## PreRequisites and Tested using following versions.
-    * Install Maven.(3.5.4)
+    * Install Maven(3.5.4)
     * Install MySQL8 and configure root user and password(using nativesql password)
     * Install Node and npm
     * Install Python 3, virtualenv
