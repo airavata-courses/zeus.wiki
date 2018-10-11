@@ -5,6 +5,8 @@
 3) Install MySQL and set the root user and password
    `sudo apt-get update`
    `sudo apt-get install mysql-server`
+   `sudo bash`
+   `service mysql start `
 4) Install npm
    ` sudo apt-get install npm`
 5) Install maven
