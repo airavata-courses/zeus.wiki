@@ -9,4 +9,6 @@
    ' sudo apt-get install npm'
 5) Install maven
    ' sudo apt-get install maven'
+6) Install JDK
+    apt-get install default-jdk
 4)Follow the instructions specified on Assignment-1 Wiki
