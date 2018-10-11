@@ -11,4 +11,6 @@
    ' sudo apt-get install maven'
 6) Install JDK
     apt-get install default-jdk
+7) Install Pip
+    sudo apt install python3-pip
 4)Follow the instructions specified on Assignment-1 Wiki
