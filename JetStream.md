@@ -16,7 +16,7 @@
 
    ` sudo apt-get install npm`
 
-   ` sudo apt-get install node`
+   ` sudo apt install nodejs`
 5) Install maven
 
    ` sudo apt-get install maven`
