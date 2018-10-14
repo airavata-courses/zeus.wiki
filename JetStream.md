@@ -12,9 +12,11 @@
 
    `sudo apt install mysql-server mysql-client`
 
-4) Install npm
+4) Install npm and node
 
    ` sudo apt-get install npm`
+
+   ` sudo apt-get install node`
 5) Install maven
 
    ` sudo apt-get install maven`
