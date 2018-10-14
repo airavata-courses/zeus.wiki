@@ -18,8 +18,11 @@
 
    ` sudo apt install nodejs`
 5) Install maven
-
+   
+   ` apt-cache search maven`
    ` sudo apt-get install maven`
+
+  
 6) Install JDK
 
     `apt-get install default-jdk`
