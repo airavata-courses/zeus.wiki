@@ -5,9 +5,13 @@
 3) Install MySQL and set the root user and password
 
    `cd /tmp/ && wget https://dev.mysql.com/get/mysql-apt-config_0.8.10-1_all.de`
+
    `sudo dpkg -i mysql-apt-config_0.8.10-1_all.deb`
+
    `sudo apt update`
+
    `sudo apt install mysql-server mysql-client`
+
 4) Install npm
 
    ` sudo apt-get install npm`
