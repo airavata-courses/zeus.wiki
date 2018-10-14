@@ -40,7 +40,7 @@
 
     `sudo apt install python3-pip`
 
-8)Follow the instructions specified on Assignment-1 Wiki
+8) Follow the instructions specified on Assignment-1 Wiki
 
     `git clone -b releasebranch1_assgn1 https://github.com/airavata-courses/zeus.git cd zeus/scripts`
 
