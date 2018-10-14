@@ -38,4 +38,16 @@
 7) Install Pip
 
     `sudo apt install python3-pip`
+
 4)Follow the instructions specified on Assignment-1 Wiki
+    `git clone -b releasebranch1_assgn1 https://github.com/airavata-courses/zeus.git cd zeus/scripts`
+
+    `chmod u+x */*`
+
+    `./GetProject.sh`
+ 
+    `./Run-Micorservices.sh `
+
+    ` 129.114.17.154:3001` 
+
+    (you need to replace with your ipaddress of machin in jetstream)
