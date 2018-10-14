@@ -11,12 +11,21 @@
    `sudo apt update`
 
    `sudo apt install mysql-server mysql-client`
+  
+   `ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'root'`
 
 4) Install npm and node
 
    ` sudo apt-get install npm`
 
    ` sudo apt install nodejs`
+
+   `sudo apt install curl`
+
+   `curl -sL https://deb.nodesource.com/setup_10.x | sudo bash -`
+   
+   `sudo apt install nodejs`
+
 5) Install maven
    
    ` apt-cache search maven`
