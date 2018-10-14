@@ -3,10 +3,10 @@
 1) Login to jetstream with xsede credentials
 2) Create a project and launch an Ubuntu instance
 3) Install MySQL and set the root user and password
-   `sudo apt-get update`
-   `sudo apt-get install mysql-server`
-   `sudo bash`
-   `service mysql start `
+   `cd /tmp/ && wget https://dev.mysql.com/get/mysql-apt-config_0.8.10-1_all.de`
+   `sudo dpkg -i mysql-apt-config_0.8.10-1_all.deb`
+   `sudo apt update`
+   `sudo apt install mysql-server mysql-client`
 4) Install npm
    ` sudo apt-get install npm`
 5) Install maven
