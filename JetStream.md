@@ -12,7 +12,9 @@
 
    `sudo apt install mysql-server mysql-client`
   
-   `ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'root'`
+   `ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'root';`
+  
+   `flush privileges;`
 
 4) Install npm and node
 
@@ -48,6 +50,8 @@
 
     `./GetProject.sh`
  
+    Note: Make sure to change username and password in constants.js as configured for MySQL on jetstream
+
     `./Run-Micorservices.sh `
 
     ` 129.114.17.154:3001` 
