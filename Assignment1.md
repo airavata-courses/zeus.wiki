@@ -15,7 +15,7 @@
    `cd zeus/scripts`
 
 ### change the permission to execute scripts 
-   `chmod u+x */*`
+   `chmod u+x *.*`
 
 ### Run the file. This will pull all the branches to your local
    `./GetProject.sh`
