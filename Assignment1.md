@@ -11,6 +11,7 @@
 
 ### clone the repo into it and navigate to the scripts directory
    `git clone -b releasebranch1_assgn1 https://github.com/airavata-courses/zeus.git`
+
    `cd zeus/scripts`
 
 ### change the permission to execute scripts 
