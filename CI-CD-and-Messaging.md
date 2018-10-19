@@ -9,3 +9,5 @@
 **Snapshot of the pipeline is attached below**
 
 ![Jenkins Build](https://github.com/airavata-courses/zeus/blob/master/Jenkins%20build.PNG)
+
+https://github.com/airavata-courses/zeus/blob/master/Jenkins-Pipeline.png
