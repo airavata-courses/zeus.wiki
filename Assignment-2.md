@@ -3,11 +3,15 @@
 Work Progress:
 
 1) Added a feature to play the video
-2) Implemented RabbitMQ for messaging
-3) Dockerized 3 microservices
-4) Dockerized MySQL database and RabbitMQ
+2) Hosted the application on JetStream
+3) Configured CI/CD using Jenkins
+4) Implemented RabbitMQ for messaging
+5) Dockerized 3 microservices
+6) Dockerized MySQL database and RabbitMQ
 
 * [Architecture Diagram](https://github.com/airavata-courses/zeus/blob/master/Architechture-Assignment2.png)
-* [CI/CD and Messaging](https://github.com/airavata-courses/zeus/wiki/CI-CD-and-Messaging)
-* [Jenkins (Installation Guide)](https://github.com/airavata-courses/zeus/wiki/Jenkins)
 * [JetStream (CI/CD and Messaging)](https://github.com/airavata-courses/zeus/wiki/JetStream)
+* [Jenkins (Installation Guide)](https://github.com/airavata-courses/zeus/wiki/Jenkins)
+* [CI/CD and Messaging](https://github.com/airavata-courses/zeus/wiki/CI-CD-and-Messaging)
+
+
