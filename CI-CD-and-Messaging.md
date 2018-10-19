@@ -10,4 +10,4 @@
 
 ![Jenkins Build](https://github.com/airavata-courses/zeus/blob/master/Jenkins%20build.PNG)
 
-https://github.com/airavata-courses/zeus/blob/master/Jenkins-Pipeline.png
+![Jenkins Build](https://github.com/airavata-courses/zeus/blob/master/Jenkins-Pipeline.png)
