@@ -12,7 +12,7 @@ Work Progress:
 * [Architecture Diagram](https://github.com/airavata-courses/zeus/blob/master/Architechture-Assignment2.png)
 * [JetStream (CI/CD and Messaging)](https://github.com/airavata-courses/zeus/wiki/JetStream)
 * [Jenkins (Installation Guide)](https://github.com/airavata-courses/zeus/wiki/Jenkins)
-* [Containerized](https://github.com/airavata-courses/zeus/blob/master/DockerContainers.png)
+* [Containerized](https://github.com/airavata-courses/zeus/wiki/Dockerized)
 * [CI/CD and Messaging](https://github.com/airavata-courses/zeus/wiki/CI-CD-and-Messaging)
 
 
