@@ -3,11 +3,12 @@
 
    https://websiteforstudents.com/install-jenkins-on-ubuntu-16-04-17-10-18-04-lts-server/
 
-3) configured the webhooks on our repository to the below systems to CI/CD for the branch releasebranch2_assign2 
-   
-   `http://149.165.170.21:8080`
+3) configured the webhooks on our repository to the below systems to CI/CD for the branch releasebranch2_assign2
 
-   `http://129.114.17.92:8080`
+   [JenkinsURL1](http://149.165.170.21:8080)
+   
+   [JenkinsURL2](http://129.114.17.92:8080)
+   
 
 4) Polled Jenkins to detect changes made on branch `releasebranch2_assign2`
 
