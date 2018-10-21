@@ -15,7 +15,7 @@
 
    [JenkinsURL1](http://149.165.170.21:8080)
    
-   [JenkinsURL2](http://129.114.17.92:8080)
+   [JenkinsURL2](http://149.165.170.188:8080)
    
 
 4) Polled Jenkins to detect changes made on branch `releasebranch2_assign2`
