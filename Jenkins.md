@@ -3,6 +3,13 @@
 
    https://websiteforstudents.com/install-jenkins-on-ubuntu-16-04-17-10-18-04-lts-server/
 
+   Made sure Jenkins user is added to sudoers file
+   
+   And below commands are run to prepare the environment
+   
+   sh 'apt-cache search maven'
+   sh 'sudo apt-get install maven'
+
 3) configured the webhooks on our repository to the below systems to CI/CD for the branch releasebranch2_assign2
 
    [JenkinsURL1](http://149.165.170.21:8080)
