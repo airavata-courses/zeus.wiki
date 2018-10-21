@@ -32,5 +32,10 @@
 ![Jenkins Build System2](https://github.com/airavata-courses/zeus/blob/master/JenkinsPipeline.png)
 
 
+# Configuring WebHook
+Before configuring webhook from Settings page on git repository made sure, firewall adjustments are done on the remote server
+
+  `https://linuxize.com/post/how-to-install-jenkins-on-ubuntu-18-04/`
+
     
    
