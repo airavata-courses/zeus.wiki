@@ -9,6 +9,10 @@ Work Progress:
 5) Dockerized 3 microservices
 6) Dockerized MySQL database and RabbitMQ
 
+Access our application at 
+
+`http://149.165.168.221:3001`
+
 * [Architecture Diagram](https://github.com/airavata-courses/zeus/blob/master/Architechture-Assignment2.png)
 * [JetStream (CI/CD and Messaging)](https://github.com/airavata-courses/zeus/wiki/JetStream)
 * [Jenkins (Installation Guide)](https://github.com/airavata-courses/zeus/wiki/Jenkins)
