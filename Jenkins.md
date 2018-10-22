@@ -13,7 +13,7 @@
 
 3) configured the webhooks on our repository to the below systems to CI/CD for the branch releasebranch2_assign2
 
-   [JenkinsURL1](http://149.165.170.21:8080)
+   [JenkinsURL1](http://149.165.168.221:8080)
    
    [JenkinsURL2](http://149.165.170.188:8080)
    
