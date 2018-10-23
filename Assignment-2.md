@@ -1,26 +1,56 @@
-# Welcome to the zeus wiki for Assignment2 Instructions!
-
-Work Progress:
-
-1) Added a feature to play the video
-2) Hosted the application on JetStream
-3) Configured CI/CD using Jenkins
-4) Implemented RabbitMQ for messaging
-5) Dockerized 3 microservices
-6) Dockerized MySQL database and RabbitMQ
-
-Access our application at 
-
-`http://149.165.170.230:3001`
+# Assignment2 Progress
 
 ## Architecture Diagram
-![](https://github.com/airavata-courses/zeus/blob/master/Architechture2.png)
+![](https://github.com/airavata-courses/zeus/blob/master/Architecture2-Zeus.png)
 
-## Jenkins Link
+## Things Achieved:
 
-## Containerization Microservices
+* Automated CI/CD using Jenkins (webhook and Jenkinsfile)
+* Containerized the microservices
+* Containerized MySql and RabbitMQ servers
+* Hosted the application on JetStream
+* Added a new feature to play video
 
-## Messaging
+## Quick Links
+* [Jenkins URL](http://149.165.170.230:8080/)
+* [RabbitMQ Management Console](http://149.165.170.230:15672/) 
+* [ZeusTube](http://149.165.170.230:3001/)
+
+
+**Note:** Email us for credentials
+
+## Steps to test our CI/CD:
+* Login to our [Jenkins URL](http://149.165.170.230:8080/)
+* Goto Zeus_Pipeline project and click Build Now in the left pane
+* Once the build is completed the application goes live at [ZeusTube](http://149.165.170.230:3001/)
+* The pipeline will kill existing docker containers and create new containers again.
+
+
+**Jenkins Pipeline:**
+![Jenkins Pieline](https://github.com/airavata-courses/zeus/blob/master/Jenkins-Pipeline.png)
+
+
+**Docker Containers:**
+![Docker Containers](https://github.com/airavata-courses/zeus/blob/master/DockerContainers.png)
+
+
+## Steps to test our Messaging:
+* We have implemented RabbitMQ between our Java and Python Microsevice where Java Microservice acts as Producer and Python Microservice is Consumer
+* You can see the Message rates via the [RabbitMQ Management Console](http://149.165.170.230:15672/) 
+![RabbitMQ](https://github.com/airavata-courses/zeus/blob/master/Rabbit%20MQ.png)
+* Our consumer increases count each time a video is searched using the search bar of a particular video category in userpreferences table to test it we have opened an endpoint which can be accessed here [UserPreferences Table](http://149.165.170.230:4000/getPrefs)
+* The number in the last field of the JSON is the count which will increase each time you search a video.
+
+
+## To Replicate the project in your JetStream instance.
+* Start your JetStream instance. We have used `JS-API-Featured-Ubuntu16-Sep-18-2018`	
+* Install Jenkins. Follow the instructions mentioned in this website https://websiteforstudents.com/install-jenkins-on-ubuntu-16-04-17-10-18-04-lts-server/
+* Add Jenkins to the list of sudoers file.
+* Install Maven (This is a bug. This step which will be automated in future release).
+* Login into Jenkins and create a pipeline project. You can replicate our pipeline configuration in your jenkins pipeline.
+* After setting it up. You can click Build Now in the left pane to deploy our project.
+
+
 
 
 
