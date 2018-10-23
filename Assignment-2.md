@@ -11,12 +11,18 @@ Work Progress:
 
 Access our application at 
 
-`http://149.165.168.221:3001`
+`http://149.165.170.230:3001`
 
-* [Architecture Diagram](https://github.com/airavata-courses/zeus/blob/master/Architechture2.png)
-* [JetStream (CI/CD and Messaging)](https://github.com/airavata-courses/zeus/wiki/JetStream)
-* [Jenkins (Installation Guide)](https://github.com/airavata-courses/zeus/wiki/Jenkins)
-* [Containerized](https://github.com/airavata-courses/zeus/wiki/Dockerized)
-* [CI/CD and Messaging](https://github.com/airavata-courses/zeus/wiki/CI-CD-and-Messaging)
+## Architecture Diagram
+![](https://github.com/airavata-courses/zeus/blob/master/Architechture2.png)
+
+## Jenkins Link
+
+## Containerization Microservices
+
+## Messaging
+
+
+
 
 
