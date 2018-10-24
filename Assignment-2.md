@@ -3,7 +3,7 @@
 
 ## Things Achieved:
 
-* Automated CI/CD using Jenkins (webhook and Jenkinsfile)
+* Automated CI/CD using Jenkins (webhook and Jenkins file)
 * Containerized the microservices
 * Containerized MySql and RabbitMQ servers
 * Hosted the application on JetStream
