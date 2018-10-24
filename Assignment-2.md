@@ -1,5 +1,3 @@
-# Assignment2 Progress
-
 ## Architecture Diagram
 ![](https://github.com/airavata-courses/zeus/blob/master/Architecture2-Zeus.png)
 
