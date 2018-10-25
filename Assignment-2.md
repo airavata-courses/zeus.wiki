@@ -1,5 +1,5 @@
 ## Architecture Diagram
-![](https://github.com/airavata-courses/zeus/blob/master/Architecture2-Zeus.png)
+![](https://github.com/airavata-courses/zeus/blob/master/ArchitectureDiagram.png)
 
 ## Things Achieved:
 
