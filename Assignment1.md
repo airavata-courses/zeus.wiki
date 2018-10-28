@@ -91,7 +91,8 @@
     cd PythonFlaskWork/zeus/
     virtualenv venv
     source bin/activate
-    pip install -r python_flask_ms/requirements.txt
+    cd venv
+    pip install -r python_flask_ms/requirements.txt  
     cd python_flask_ms/app
     python server.py
 
