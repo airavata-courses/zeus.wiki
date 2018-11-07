@@ -13,4 +13,6 @@
 
 ## LoadBalancing
 ![](https://github.com/airavata-courses/zeus/blob/master/LoadBalancing-LoginMicroservice.png)
+![](https://github.com/airavata-courses/zeus/blob/master/LoadBalancing-PythonMicroservice.png)
+![](https://github.com/airavata-courses/zeus/blob/master/LoadBalancing-SearchMicroservice.png)
 
