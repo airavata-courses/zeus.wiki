@@ -10,10 +10,10 @@
 * FrontEnd to display Recommended Videos
 
 ## Quick Links
-## Zookeeper
+## Zookeeper Tree
 ![](https://github.com/airavata-courses/zeus/blob/master/zookeeper%20tree.png)
 ![](https://github.com/airavata-courses/zeus/blob/master/ZookeeperTree.png)
-## LoadBalancing
+## LoadBalancing Charts
 ![](https://github.com/airavata-courses/zeus/blob/master/LoadBalancing-LoginMicroservice.png)
 ![](https://github.com/airavata-courses/zeus/blob/master/LoadBalancing-PythonMicroservice.png)
 ![](https://github.com/airavata-courses/zeus/blob/master/LoadBalancing-SearchMicroservice.png)
