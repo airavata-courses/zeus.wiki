@@ -1,6 +1,6 @@
 ## Architecture Diagram
 
-
+![](https://github.com/airavata-courses/zeus/blob/master/Architecture3.png)
 
 ## Things Achieved
 
