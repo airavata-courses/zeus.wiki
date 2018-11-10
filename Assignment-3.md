@@ -19,7 +19,7 @@ We have used docker for zookeeper. Once we trigger the build through jenkins, th
 ![](https://github.com/airavata-courses/zeus/blob/master/zookeeper%20tree.png)
 
 In the above tree, all the instances(leaf nodes) are maintained as ephemeral. Thus if the connection from the client is lost or deleted, the child node also gets deleted by itself from the tree.
-Also if we need to add another node, we just have to configure Jenkins and trigger the build. Automatically new nodes get created and get attached to the parent node. Thus we achieved Scalability.
+Also if we need to bring up another node to serve, we just have to configure Jenkins in a machine and trigger the build. Automatically new nodes get created and get attached to the parent node in the zookeeper tree. Thus we achieved Scalability.
 
 ![](https://github.com/airavata-courses/zeus/blob/master/ZookeeperTree.png)
 ## LoadBalancing Charts
