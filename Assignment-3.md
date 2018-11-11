@@ -14,11 +14,11 @@
 * [ZeusTube](http://149.165.170.230:3001/)
 
 Inorder to test our zookeeper and loadbalancing service, you can hit the below end points and observe the count value getting changed:
-Each time you Login: 
+ ### Each time you Login: 
  * http://149.165.170.230:3051/getRequestHitCount vs http://149.165.168.221:3051/getRequestHitCount
-Each time you fetch the videos:
+ ### Each time you fetch the videos:
  * http://149.165.170.230:4000/getServerHitCount vs http://149.165.170.230:4000/getServerHitCount
-Each time you search the videos:
+ ### Each time you search the videos:
  * http://149.165.170.230:8090/search/v2 vs http://149.165.170.230:8090/getServerHitCount/search/v2
 
 ## Zookeeper Tree
