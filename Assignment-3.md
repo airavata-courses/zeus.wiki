@@ -26,10 +26,19 @@ We have used docker for zookeeper. Once we trigger the build through jenkins, th
 
 ![](https://github.com/airavata-courses/zeus/blob/master/zookeeper%20tree.png)
 
+![](https://github.com/airavata-courses/zeus/blob/master/ZookeeperTree.png)
+
+## Scalability
 In the above tree, all the instances(leaf nodes) are maintained as ephemeral. Thus if the connection from the client is lost or deleted, the child node also gets deleted by itself from the tree.
 Also if we need to bring up another node to serve, we just have to configure Jenkins in a machine and trigger the build. Automatically new nodes get created and get attached to the parent node in the zookeeper tree. Thus we achieved Scalability.
 
-![](https://github.com/airavata-courses/zeus/blob/master/ZookeeperTree.png)
+For example, I have brought down the node microservice on 149.165.168.221:3051 and brought up the same on my local machine(The ip address of my local machine is 149.160.172.67) You can observe the changes here.
+
+![](https://github.com/airavata-courses/zeus/blob/master/Scalability.png)
+
+
+
+
 ## LoadBalancing Charts
 ![](https://github.com/airavata-courses/zeus/blob/master/LoadBalancing-LoginMicroservice.png)
 ![](https://github.com/airavata-courses/zeus/blob/master/LoadBalancing-PythonMicroservice.png)
