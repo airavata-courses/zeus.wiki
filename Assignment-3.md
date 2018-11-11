@@ -17,9 +17,9 @@ Inorder to test our zookeeper and loadbalancing service, you can hit the below e
  #### Each time you Login: 
  * http://149.165.170.230:3051/getRequestHitCount vs http://149.165.168.221:3051/getRequestHitCount
  #### Each time you fetch the videos:
- * http://149.165.170.230:4000/getServerHitCount vs http://149.165.170.221:4000/getServerHitCount
+ * http://149.165.170.230:4000/getServerHitCount vs http://149.165.168.221:4000/getServerHitCount
  #### Each time you search the videos:
- * http://149.165.170.230:8090/search/v2 vs http://149.165.170.221:8090/getServerHitCount/search/v2
+ * http://149.165.170.230:8090/search/v2 vs http://149.165.168.221:8090/getServerHitCount/search/v2
 
 ## Zookeeper Tree
 We have used docker for zookeeper. Once we trigger the build through jenkins, the microservices gets build. During building, each microservice gets attached to the parent in the zookeeper tree. Whenever any request comes from the node controller, it queries the existing child nodes of the requested microservice and picks one of the child and routes the request to that child node.
