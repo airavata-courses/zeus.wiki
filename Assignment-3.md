@@ -6,7 +6,6 @@
 
 * Configured zookeeper for every microservice
 * Configured LoadBalancer
-* Configured Google OAuth
 * FrontEnd to display Recommended Videos
 
 ## Quick Links
