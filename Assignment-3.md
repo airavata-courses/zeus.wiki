@@ -45,7 +45,12 @@ We have written our controller in nodejs which picks one of the ephimeral nodes 
 ![](https://github.com/airavata-courses/zeus/blob/master/LoadBalancing-SearchMicroservice.png)
 
 **Performance Test with parallel users**
-We have used JMeter to hit our endpoints with parallel users. We have increased the load by increasing the parallel user count from 50 to 150. Our application begain to send bad responsed when we more than 150 users tried to access the users. We felt the reason behind this was the database connection and querying operation was too heavy. We can overcome this problem by scaling up our microservices or using a cache to reduce the number of calls made to the database. Below are the observations we made.
+
+* We have used JMeter to hit our endpoints with parallel users. We have increased the load by increasing the parallel user count from 50 to 100/150.
+* Our application began to send bad responses when we more than 150 users for python microservice and 100 users for Java Microservice tried to access the users.
+* We felt the reason behind this was the database connection and querying operation was too heavy. We can overcome this problem by scaling up our microservices or using a cache to reduce the number of calls made to the database.
+
+Below are the observations we made.
 
 Python End Point with 
 Users:
