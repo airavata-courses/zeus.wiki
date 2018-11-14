@@ -50,15 +50,9 @@ We have written our controller in nodejs which picks one of the ephimeral nodes 
 * Our application began to send bad responses when we more than 150 users for python microservice and 100 users for Java Microservice tried to access the users.
 * We felt the reason behind this was the database connection and querying operation was too heavy. We can overcome this problem by scaling up our microservices or using a cache to reduce the number of calls made to the database.
 
-Below are the observations we made.
+Below are the observations we made
 
-Python End Point with 
-Users:
-100: Haritha: 47, Aravind 53
-150: Haritha: 
-200: Haritha: 21, Aravind 32
-Java Ms:
-100 users: 15 each 15 each rest fail
+![](https://github.com/airavata-courses/zeus/blob/master/JmeterStatistics.png)
 
 
 
