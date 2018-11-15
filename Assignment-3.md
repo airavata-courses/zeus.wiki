@@ -7,12 +7,17 @@
 * Configured zookeeper for every microservice
 * Configured LoadBalancer
 * FrontEnd to display Recommended Videos
+* Sign in with Google feature using oauth2
 
 ## Quick Links
 * [Jenkins URL](http://149.165.170.230:8080/)
 * [ZeusTube](http://149.165.170.230:3001/)
 
-Inorder to test our zookeeper and loadbalancing service, you can hit the below end points and observe the count value getting changed:
+## Google Sign using Oauth2:
+We have added Sign In with Google feature. To achieve this we have used Google Plus API using OAuth2 client id and secret key.
+https://developers.google.com/identity/protocols/OAuth2
+
+In order to test our zookeeper and load balancing service, you can hit the below endpoints and observe the count value getting changed:
  #### Each time you fetch the videos:
  * http://149.165.170.230:4000/getServerHitCount vs http://149.165.168.221:4000/getServerHitCount
  #### Each time you search the videos:
