@@ -28,7 +28,7 @@ In order to test our zookeeper and load balancing service, you can hit the below
  #### Each time you fetch the videos:
  * http://149.165.170.230:4000/getServerHitCount vs http://149.165.168.221:4000/getServerHitCount
  #### Each time you search the videos:
- * http://149.165.170.230:8090/search/v2 vs http://149.165.168.221:8090/getServerHitCount/search/v2
+ * http://149.165.170.230:8090/search/v2 vs http://149.165.168.221:8090/search/v2
 
 
 ## Scalability and Fault Tolerance
