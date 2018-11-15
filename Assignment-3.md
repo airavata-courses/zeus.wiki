@@ -13,7 +13,7 @@
 * [Jenkins URL](http://149.165.170.230:8080/)
 * [ZeusTube](http://149.165.170.230:3001/)
 
-## Google Sign using Oauth2:
+## Google SignIn using Oauth2:
 We have added Sign In with Google feature. To achieve this we have used Google Plus API using OAuth2 client id and secret key.
 https://developers.google.com/identity/protocols/OAuth2
 
