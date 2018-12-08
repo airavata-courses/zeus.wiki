@@ -13,9 +13,9 @@ Develop each of the functionality in this website using below technologies
 
 All of the microservices communicate via REST API
 
-## High level Overview/ Napkin diagram
+## High-level Overview/ Napkin diagram
 
-![](https://github.com/airavata-courses/zeus/blob/master/napkin_diagram.jpg)
+![](https://github.com/airavata-courses/zeus/blob/master/Images/napkin_diagram.jpg)
 
 ## User Stories
 1) As a user, I want to login to the website and select a video from the list of videos
