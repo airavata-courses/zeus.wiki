@@ -1,6 +1,6 @@
 ## Architecture Diagram
 
-![](https://github.com/airavata-courses/zeus/blob/master/Architecture3redefined.png)
+![](https://github.com/airavata-courses/zeus/blob/master/Images/Architecture3redefined.png)
 
 ## Things Achieved
 
@@ -20,9 +20,9 @@ https://developers.google.com/identity/protocols/OAuth2
 ## Zookeeper Structure
 We have used official zookeeper docker image. Once we trigger the build through Jenkins, the microservices gets build. During building, each microservice gets attached to the parent in the zookeeper tree. Whenever any request comes from the node controller, it queries the existing child nodes of the requested microservice and picks one of the child nodes and routes the request to that child node.
 
-![](https://github.com/airavata-courses/zeus/blob/master/zookeeper%20tree.png)
+![](https://github.com/airavata-courses/zeus/blob/master/Images/zookeeper%20tree.png)
 
-![](https://github.com/airavata-courses/zeus/blob/master/ZookeeperTree.png)
+![](https://github.com/airavata-courses/zeus/blob/master/Images/ZookeeperTree.png)
 
 In order to test our zookeeper and load balancing service, you can hit the below endpoints and observe the count value getting changed each time you access our website:
  #### Each time you fetch the videos:
@@ -39,16 +39,16 @@ Also if we need to bring up another node to serve, we just have to run the docke
 1. Initially, we have two nodes attached to the zookeeper "Node" and we have stopped one of the microservice on 149.165.168.221:3051. You can see that the node gets automatically disconnected. Even when the docker container is stopped the controller will not be affected as it will pick the container which is running. 
 2. In a similar way if we run the node docker image in a different VM which has the following IP address is 149.160.172.67. It gets attached as an ephemeral node under zookeeper "Node" node.
 
-![](https://github.com/airavata-courses/zeus/blob/master/Scalability.png)
+![](https://github.com/airavata-courses/zeus/blob/master/Images/Scalability.png)
 
 
 ## Profiling (Observations made on our application):
 
 **Load Balancing:**
 We have written our controller in nodejs which picks one of the ephemeral nodes in the respective tree structure and serves the request. The below is the observations we made as you can see the request are being served to both the microservices almost evenly.
-![](https://github.com/airavata-courses/zeus/blob/master/LoadBalancing-LoginMicroservice.png)
-![](https://github.com/airavata-courses/zeus/blob/master/LoadBalancing-PythonMicroservice.png)
-![](https://github.com/airavata-courses/zeus/blob/master/LoadBalancing-SearchMicroservice.png)
+![](https://github.com/airavata-courses/zeus/blob/master/Images/LoadBalancing-LoginMicroservice.png)
+![](https://github.com/airavata-courses/zeus/blob/master/Images/LoadBalancing-PythonMicroservice.png)
+![](https://github.com/airavata-courses/zeus/blob/master/Images/LoadBalancing-SearchMicroservice.png)
 
 **Performance Test with parallel users**
 
@@ -58,7 +58,7 @@ We have written our controller in nodejs which picks one of the ephemeral nodes 
 
 Below are the observations we made
 
-![](https://github.com/airavata-courses/zeus/blob/master/JmeterStatistics.png)
+![](https://github.com/airavata-courses/zeus/blob/master/Images/JmeterStatistics.png)
 
 
 
