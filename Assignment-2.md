@@ -1,5 +1,6 @@
 ## Architecture Diagram
-![](https://github.com/airavata-courses/zeus/blob/master/ArchitectureDiagram.png)
+![](https://github.com/airavata-courses/zeus/blob/master/Images/ArchitectureDiagram.png)
+
 
 ## Things Achieved:
 
@@ -25,17 +26,17 @@
 
 
 **Jenkins Pipeline:**
-![Jenkins Pieline](https://github.com/airavata-courses/zeus/blob/master/Jenkins-Pipeline.png)
+![Jenkins Pieline](https://github.com/airavata-courses/zeus/blob/master/Images/Jenkins-Pipeline.png)
 
 
 **Docker Containers:**
-![Docker Containers](https://github.com/airavata-courses/zeus/blob/master/DockerContainers.png)
+![Docker Containers](https://github.com/airavata-courses/zeus/blob/master/Images/DockerContainers.png)
 
 
 ## Steps to test our Messaging:
 * We have implemented RabbitMQ between our Java and Python Microsevice where Java Microservice acts as Producer and Python Microservice is Consumer
 * You can see the Message rates via the [RabbitMQ Management Console](http://149.165.170.230:15672/) 
-![RabbitMQ](https://github.com/airavata-courses/zeus/blob/master/Rabbit%20MQ.png)
+![RabbitMQ](https://github.com/airavata-courses/zeus/blob/master/Images/Rabbit%20MQ.png)
 * Our consumer increases count each time a video is searched using the search bar of a particular video category in userpreferences table to test it we have opened an endpoint which can be accessed here [UserPreferences Table](http://149.165.170.230:4000/getPrefs)
 * The number in the last field of the JSON is the count which will increase each time you search a video.
 
