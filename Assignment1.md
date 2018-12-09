@@ -1,5 +1,7 @@
 # Project Overview
+
 # Architecture
+![](https://github.com/airavata-courses/zeus/blob/master/Images/architechture-redefined.png)
 # Steps to start the application
 
 ![](https://api.travis-ci.org/airavata-courses/zeus.svg?branch=devbranch_assgn1)
