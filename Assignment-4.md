@@ -1,7 +1,7 @@
-### CI/CD Approach
+
 ## System Overview
 
-The main idea of the project is to develop a video playing website using micro service architecture providing the user with functionalities to log in, signup, display all videos from the repository, search for a video, play a video and suggest a list of videos.
+The main idea of the project is to develop a video playing website using microservice architecture providing the user with functionalities to log in, signup, display all videos from the repository, search for a video, play a video and suggest a list of videos.
 
 ## Architecture
 ![Final Architecture](https://github.com/airavata-courses/zeus/blob/master/Images/Architecture2-Zeus%20(2)%20(2).png)
@@ -11,12 +11,19 @@ The main idea of the project is to develop a video playing website using micro s
 ### Microservices and Controller Implementations:
 * The three microservices are implemented in SpringBoot, NodeJS/Express, and Python/Flask.
 * The SpringBoot microservice handles the search requests of the application. It queries the Elasticsearch cluster to get the results. It is also used as the producer to add user preferences to the RabbitMQ.
-* The NodeJS/Express microservice handles the login and Signup feature.
+* The NodeJS/Express microservice handles the login and Signup feature by contacting MySQL database.
 * The Python/Flask Microservice provides data for homepage and data for the recommendations screen from MySQL database. It also acts as Consumer for the RabbitMQ and generates user recommendations.
 * The Controller is another Node/Express application which maintains a client-side session using cookies. It utilizes the endpoints exposed by these microservices and generates views for the application. Since we have a client-side authentication in our controller we were able to maintain session even after having replicas of our controller.
 
 ### CI/CD Approach:
+* All our microservices and controllers have their own build and deploy Jobs on [Jenkins](http://js-170-230.jetstream-cloud.org:8080/login?from=%2F)
+* Each microservice has its own branch and a Jenkinsfile pipeline is configured to watch the changes in Github via webhook and run the build job which tests and builds the docker images and pushes them to DockerHub. Each of our microservice have their build image repositories in [DockerHub Repository](https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=aravindbharatha&starCount=0) 
+* Coming to our deployment part, once the images are updated in the dockerhub, we have configured a webhook in dockerhub repository and used Cloudbees docker pluguin in Jenkins to watch for changes in the dockerhub repositories.
+* Once our Jenkins job notices changes in the dockerhub repository it runs kuberenetes commands to update the docker images of the exisiting pods in our deployments with the newer(latest) image in dockerhub. We have configured our Jenkins user to run Kuberentes commands.
+* We have made a quick demo video showing our CI/CD approach ([Demo Video](https://www.youtube.com/watch?v=u1nUsIOf2pI&feature=youtu.be)).
+
 ### Sign in with Google Account using Google OAuth2:
+
 ### Asynchronous Messaging using RabbitMQ:
 ### ElasticSearch Cluster:
 ### Zookeeper(replaced with Kubernetes):
@@ -36,4 +43,5 @@ The main idea of the project is to develop a video playing website using micro s
 * [ZeusTube](http://js-170-230.jetstream-cloud.org:30009/)
 * [ZeusTubeWebsiteVideo](https://www.youtube.com/watch?v=EKs7HZsVyzA&feature=youtu.be)
 * [CI/CD Demo](https://www.youtube.com/watch?v=u1nUsIOf2pI&feature=youtu.be)
+
 
