@@ -31,6 +31,9 @@ The main idea of the project is to develop a video playing website using micro s
 ## Evolution
 
 ## QuickLinks:
-
-
+* [Jenkins URL](http://js-170-230.jetstream-cloud.org:8080/login?from=%2F)
+* [RabbitMQ Management Console](http://js-170-230.jetstream-cloud.org:15672/)
+* [ZeusTube](http://js-170-230.jetstream-cloud.org:30009/)
+* [ZeusTubeWebsiteVideo](https://www.youtube.com/watch?v=EKs7HZsVyzA&feature=youtu.be)
+* [CI/CD Demo](https://www.youtube.com/watch?v=u1nUsIOf2pI&feature=youtu.be)
 
