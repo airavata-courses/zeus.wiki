@@ -19,10 +19,12 @@ The main idea of the project is to develop a video playing website using microse
 * All our microservices and controllers have their own build and deploy Jobs on [Jenkins](http://js-170-230.jetstream-cloud.org:8080/login?from=%2F)
 * Each microservice has its own branch and a Jenkinsfile pipeline is configured to watch the changes in Github via webhook and run the build job which tests and builds the docker images and pushes them to DockerHub. Each of our microservice have their build image repositories in [DockerHub Repository](https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=aravindbharatha&starCount=0) 
 * Coming to our deployment part, once the images are updated in the dockerhub, we have configured a webhook in dockerhub repository and used Cloudbees docker pluguin in Jenkins to watch for changes in the dockerhub repositories.
-* Once our Jenkins job notices changes in the dockerhub repository it runs kuberenetes commands to update the docker images of the exisiting pods in our deployments with the newer(latest) image in dockerhub. We have configured our Jenkins user to run Kuberentes commands.
+* Once our Jenkins job notices changes in the dockerhub repository it runs kuberenetes commands to update the docker images of the exisiting pods in our deployments with the newer(latest) image in docker hub. We have configured our Jenkins user to run Kuberentes commands.
 * We have made a quick demo video showing our CI/CD approach ([Demo Video](https://www.youtube.com/watch?v=u1nUsIOf2pI&feature=youtu.be)).
 
 ### Sign in with Google Account using Google OAuth2:
+* We have implemented Sign in with Google account using Google OAuth2 Web SDK. Once the client clicks on the sign in with Google button he/she will be redirected to the google authentication portal using the client keys.
+* After the user is authenticated by google the user will be redirected back to our application using the redirect URL mentioned in the Google Application console and the user we will be able to access our application 
 
 ### Asynchronous Messaging using RabbitMQ:
 ### ElasticSearch Cluster:
