@@ -30,7 +30,9 @@ The main idea of the project is to develop a video playing website using microse
 *  We have implemented messaging service between our java microservice and python microservice, to recommend videos for a particular user. Whenever the user searches for a particular video on the website, an entry is pushed into the queue with userid and categoryid by java microservice. Thus it acts as producer. The consumer(Python Microservice) collects the data from queue and creates a record in the recommendations table. This table data is later used to recommend videos for a user.
 
 ### ElasticSearch:
-Our search is a character based search and our initial implementation used to hit the MySQL database for each character search resulting in an overhead. We wanted to reduce the overhead of having a DB connection executing a like query to get all results matching the query. We have used a single node elastic cluster and inserted data into the cluster and used ElasticSearch Rest High Level API Client to search for videos based on INDEX and TYPE. We have played with options by giving fuzziness attribute and found it easy to implement. The only missing part in our implementation is writing a script to insert newly added videos automatically into the cluster. We currently run a small script to insert records into our cluster.
+* Our search is a character based search and our initial implementation used to hit the MySQL database for each character search resulting in an overhead.
+* We wanted to reduce the overhead of having a DB connection executing a like query to get all results matching the query. We have used a single node Elastic Search 6.5 cluster and inserted data into the cluster and used ElasticSearch High-Level Rest Client to search for videos based on INDEX and TYPE.
+* We have played with options by giving fuzziness attribute and found it easy to implement. The only missing part in our implementation is writing a script to insert newly added videos automatically into the cluster. We currently run a small script to insert records into our cluster.
 
 ### Zookeeper(replaced with Kubernetes):
 * In our Project 3 milestone, we have implemented zookeeper for service discovery and load balancing. We have used kazoo client library for python, curator framework for Java, zkClient library for Node Js to implement zookeeper in the respective microservice. Below is the structure of our Zookeeper tree.
@@ -52,7 +54,7 @@ Kuberenetes deployments ensure that at any point of time in application state 3 
 
 ## Steps to deploy System
 
-**Set up Environment**
+* Set up Environment:
 Spin up a new instance in the Jetstream. We use docker images for our MySQL, ElasticSearch Cluster, RabbitMQ server.
 We have made a pipeline file which is present in our Releasebranch3 which can be used to set up the above software. Configure a Jenkins build job to run the pipeline file present in Releasebranch3. This would kill existing docker images and spin up new images. 
 
