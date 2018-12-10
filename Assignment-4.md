@@ -1,7 +1,7 @@
 
 ## System Overview
 
-The main idea of the project is to develop a video playing website using microservice architecture providing the user with functionalities to log in, signup, display all videos from the repository, search for a video, play a video and suggest a list of videos.
+The main idea of the project is to develop a video playing website using microservice architecture providing the user with functionalities to log in, signup, display all videos from the repository, search for a video, play a video and suggest a list of videos based on his search history.
 
 ## Architecture
 ![Final Architecture](https://github.com/airavata-courses/zeus/blob/master/Images/Architecture2-Zeus%20(2)%20(2).png)
@@ -129,5 +129,6 @@ Things achieved:
 * [ZeusTube](http://js-170-230.jetstream-cloud.org:30009/)
 * [ZeusTubeWebsiteVideo](https://www.youtube.com/watch?v=EKs7HZsVyzA&feature=youtu.be)
 * [CI/CD Demo](https://www.youtube.com/watch?v=u1nUsIOf2pI&feature=youtu.be)
+* [DockerHub Repository](https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=aravindbharatha&starCount=0)
 
 
