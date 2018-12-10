@@ -62,6 +62,46 @@ We have made a pipeline file which is present in our Releasebranch3 which can be
 You have to now install Kubernetes cluster and run the initial deployment and service yaml files present in each of the microservices branches. This would bring the initial replicas up and running.
 
 ## Evolution
+### Milestone1
+
+Things Achieved:
+* Implemented microservices architecture.
+* Shell scripts to pull and run our code(provided everything is installed locally)
+* Travis set up to test code pushes.
+
+**Summary:**
+We have setup environment by installing the MySQL-8 database instance on our local system and installed all the prerequisites such as  Maven, Node, NPM, Python3, Java8 required for our microservices. Later we have built all the three microservices on our local system independently and able to serve the users. We have written test cases for every microservice and configured Travis CI for it. In this stage, peer reviewers had trouble installing the required versions on their systems and get the system up and running.
+
+### Milestone2
+
+Things Acheieved:
+* Jenkins for CI/CD.
+* Containerization of every microservice and softwares used
+* All the containers are deployed using Jenkins pipeline.
+* Implemented Messaging Queue RabbitMQ.
+
+**Summary:**
+In this stage, we have deployed our system to JetStream and have set up Jenkins to deploy our system on to the cloud and containerized each microservice using docker and the software required RabbitMQ, MySQL. We have added the feature to play a video and suggest recommendations to our application. We implemented asynchronous messaging between our microservices using RabbitMQ. We also rolled back our MySQL database from 8.0 to 5.7 version as NodeJS doesn't have proper support with MySQL 8. In this stage, peer reviewers were relieved from installing the required dependencies and could directly access and test our system on the JetStream. Our current pipeline kills all the docker images before bringing them up causing a downtime which was later addressed by Kubernetes. We also needed a way to scale our application on need basis and we decided to use zookeeper to achieve this.
+
+### Milestone3
+
+Things Achieved:
+* Google login using OAuth2
+* Zookeeper for service discovery and loadbalancing
+* Profiling and Load testing using JMeter
+
+**Summary:** In this stage, we added user recommendations feature, sign in with google using Google OAuth2 library, implemented service discovery and load balancing using zookeeper. We also included zookeeper docker image in our build step. All microservices get themselves attached to zookeeper and are available for the controller. We maintained two replicas of each of our microservice and they automatically get detached when something goes wrong. We also implemented load balancer in our controller to randomly pick one of the ephemeral nodes in a microservice. By doing this we achieved service discovery and were able to scale our microservices on need basis. We still lacked zero downtime as we still kill all our docker images before running and our system wasn't highly available and fault tolerant (the crashed nodes weren't automatically recovered). To address all the issues we decided to move to kuberenetes. 
+
+### Milestone4
+
+Things achieved:
+* Setting up Kubernetes nodes.
+* Updated CI/CD approach
+* Elastic Search
+
+**Summary:** We have changed our CI/CD approach and we started building each of our microservices independently. Each microservice had its own build and deploy jobs which were automatically trigged based on code change and docker image change in docker hub automatically. We have also setup a kuberenetes cluster which would maintain 3 replicas of each of our microservice at any point of time. By doing this we achieved zero downtime and were able to rollout changes without bringing the system down. We also acheieved high availability and fault tolerance as our kuberenetes deployments make sure to run 3 replicas at any point of time.
+
+
 
 ## QuickLinks:
 * [Jenkins URL](http://js-170-230.jetstream-cloud.org:8080/login?from=%2F)
