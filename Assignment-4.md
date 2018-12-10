@@ -64,7 +64,9 @@ All our microservice builds are maintained at this [DockerHub Repository](https:
 ![](https://github.com/airavata-courses/zeus/blob/master/Images/dockerrepo.png)
 
 **Kubernetes Implementations**
+
 ![](https://github.com/airavata-courses/zeus/blob/master/Images/pods.png)
+
 ![](https://github.com/airavata-courses/zeus/blob/master/Images/services.png)
 
 We have created a demo video of our application and CI/CD approach can be accessed at below links
