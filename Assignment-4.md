@@ -38,10 +38,15 @@ The main idea of the project is to develop a video playing website using microse
 * Whenever a microservice is live, it attaches itself as an ephemeral node to the respective node in the zookeeper tree. Whenever a request needs to be served, controller queries the corresponding zookeeper node and gets one of the ephemeral child nodes where the actual IP address and port no. of the microservice is present to which the controller forwards the request. 
 
 ### Kubernetes:
-* LoadBalancing:
-* HighAvailability:
-* Scalability:
-* Fault Tolerance:
+In our Project 4, we have changed our service discovery and load balancing to Kubernetes from zookeeper. We have moved this move to achieve high availability and fault tolerance which was difficult to implement with zookeeper. Using Kuberenetes we have achieved zero downtime by rolling update strategy which is the default strategy in Kubernetes.
+**LoadBalancing:** 
+We have used services of type load balancer which randomly redirects the request to any one of the pods running inside the deployments. We have 4 deployments one each for the three microservices and one for the controller which. All three deployments maintain 3 pods.
+**High Availability:**
+Our system has almost zero downtime as we update our pods using the kubernetes default rolling update strategy. The Kubernetes node makes sure it brings up one node before terminating an existing node.
+**Scalability:**
+We can easily scale our application by incrementing the no.of pods in each deployment by running kuberenetes commands to increase the number of replicas.
+**Fault Tolerance:**
+Kuberenetes deployments ensure that at any point of time in application state 3 replicas of each of our microservices and controller is maintained.
 
 ## Steps to deploy System
 
