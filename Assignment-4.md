@@ -48,15 +48,33 @@ We have used services of type load balancer which randomly redirects the request
 * **High Availability:**
 Our system has almost zero downtime as we update our pods using the kubernetes default rolling update strategy. The Kubernetes node makes sure it brings up one node before terminating an existing node.
 * **Scalability:**
-We can easily scale our application by incrementing the no.of pods in each deployment by running kuberenetes commands to increase the number of replicas.
+We can easily scale our application by incrementing the no.of pods in each deployment by running kubernetes commands to increase the number of replicas.
 * **Fault Tolerance:**
 Kuberenetes deployments ensure that at any point of time in application state 3 replicas of each of our microservices and controller is maintained.
+## For peer reviewers
+Please have a look at our Jenkins file and Kubernetes yaml files at their respective branches.
+
+[Jenkins URL](http://js-170-230.jetstream-cloud.org:8080/login?from=%2F)
+
+Our Jenkins Homescreen Snapshot
+![](https://github.com/airavata-courses/zeus/blob/master/Images/Final%20Jenkins%20Pipeline.png)
+
+All our microservice builds are maintained at this [DockerHub Repository](https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=aravindbharatha&starCount=0) where tag is the build number given by jenkins.
+
+![](https://github.com/airavata-courses/zeus/blob/master/Images/dockerrepo.png)
+
+**Kubernetes Implementations**
+![](https://github.com/airavata-courses/zeus/blob/master/Images/pods.png)
+![](https://github.com/airavata-courses/zeus/blob/master/Images/services.png)
+
+We have created a demo video of our application and CI/CD approach can be accessed at below links
+* [ZeusTubeWebsiteVideo](https://www.youtube.com/watch?v=EKs7HZsVyzA&feature=youtu.be)
+* [CI/CD Demo](https://www.youtube.com/watch?v=u1nUsIOf2pI&feature=youtu.be)
 
 ## Steps to deploy System
 
 * Set up Environment:
-Spin up a new instance in the Jetstream. We use docker images for our MySQL, ElasticSearch Cluster, RabbitMQ server.
-We have made a pipeline file which is present in our Releasebranch3 which can be used to set up the above software. Configure a Jenkins build job to run the pipeline file present in Releasebranch3. This would kill existing docker images and spin up new images. 
+Spin up a new instance in the Jetstream. We use docker images for our MySQL, ElasticSearch Cluster, RabbitMQ server. We have made a pipeline file which is present in our Releasebranch3 which can be used to set up the above software. Configure a Jenkins build job to run the pipeline file present in Releasebranch3. This would kill existing docker images and spin up new images. 
 
 * Install Kuberenetes cluster and run initial deployment and services:
 You have to now install Kubernetes cluster and run the initial deployment and service yaml files present in each of the microservices branches. This would bring the initial replicas up and running.
