@@ -18,20 +18,22 @@ The main idea of the project is to develop a video playing website using microse
 ### CI/CD Approach:
 * All our microservices and controllers have their own build and deploy Jobs on [Jenkins](http://js-170-230.jetstream-cloud.org:8080/login?from=%2F)
 * Each microservice has its own branch and a Jenkinsfile pipeline is configured to watch the changes in Github via webhook and run the build job which tests and builds the docker images and pushes them to DockerHub. Each of our microservice has their build image repositories in [DockerHub Repository](https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=aravindbharatha&starCount=0) 
-* Coming to our deployment part, once the images are updated in the dockerhub, we have configured a webhook in dockerhub repository and used Cloudbees docker pluguin in Jenkins to watch for changes in the dockerhub repositories.
-* Once our Jenkins job notices changes in the dockerhub repository it runs kuberenetes commands to update the docker images of the existing pods in our deployments with the newer(latest) image in docker hub. We have configured our Jenkins user to run Kuberentes commands.
+* Coming to our deployment part, once the images are updated in the Dockerhub, we have configured a webhook in Dockerhub repository and used Cloudbees docker plugin in Jenkins to watch for changes in the Dockerhub repositories.
+* Once our Jenkins job notices changes in the Dockerhub repository it runs Kuberenetes commands to update the docker images of the existing pods in our deployments with the newer(latest) image in docker hub. We have configured our Jenkins user to run Kubernetes commands.
 * We have made a quick demo video showing our CI/CD approach ([Demo Video](https://www.youtube.com/watch?v=u1nUsIOf2pI&feature=youtu.be)).
 
 ### Sign in with Google Account using Google OAuth2:
 * We have implemented Sign in with Google account using Google OAuth2 Web SDK. Once the client clicks on the sign in with Google button he/she will be redirected to the google authentication portal using the client keys.
-* After the user is authenticated by google the user will be redirected back to our application using the redirect URL mentioned in the Google Application console and the user we will be able to access our application 
+* After the user is authenticated by google the user will be redirected back to our application using the redirect URL mentioned in the Google Application console and the user we will be able to access our application.
 
 ### Asynchronous Messaging using RabbitMQ:
-*  We have implemented messaging service between our java microservice and python microservice, to recommend videos for a particular user. Whenever the user searches for a particular video in the website,an entry is pushed into the queue with userid and categoryid by java microservice. Thus it acts as producer. The consumer(Python Microservice) collects the data from queue and creates a record in recommendations table. This table data is later used to recommend videos for a user.
+*  We have implemented messaging service between our java microservice and python microservice, to recommend videos for a particular user. Whenever the user searches for a particular video on the website, an entry is pushed into the queue with userid and categoryid by java microservice. Thus it acts as producer. The consumer(Python Microservice) collects the data from queue and creates a record in the recommendations table. This table data is later used to recommend videos for a user.
 
-### ElasticSearch Cluster:
+### ElasticSearch:
+Our search is a character based search and our initial implementation used to hit the MySQL database for each character search resulting in an overhead. We wanted to reduce the overhead of having a DB connection executing a like query to get all results matching the query. We have used a single node elastic cluster and inserted data into the cluster and used ElasticSearch Rest High Level API Client to search for videos based on INDEX and TYPE. We have played with options by giving fuzziness attribute and found it easy to implement. The only missing part in our implementation is writing a script to insert newly added videos automatically into the cluster. We currently run a small script to insert records into our cluster.
+
 ### Zookeeper(replaced with Kubernetes):
-* In our Project 3 milestone, we have implemented zookeeper for service discovery and load balancing. We have used kazoo client library for python, curator framework for java, zkClient library for Node Js to implement zookeeper in the respective microservice. Below is the structure of our Zookeeper tree.
+* In our Project 3 milestone, we have implemented zookeeper for service discovery and load balancing. We have used kazoo client library for python, curator framework for Java, zkClient library for Node Js to implement zookeeper in the respective microservice. Below is the structure of our Zookeeper tree.
 
 ![](https://github.com/airavata-courses/zeus/blob/master/Images/zookeeper%20tree.png)
 
@@ -39,16 +41,23 @@ The main idea of the project is to develop a video playing website using microse
 
 ### Kubernetes:
 In our Project 4, we have changed our service discovery and load balancing to Kubernetes from zookeeper. We have moved this move to achieve high availability and fault tolerance which was difficult to implement with zookeeper. Using Kuberenetes we have achieved zero downtime by rolling update strategy which is the default strategy in Kubernetes.
-**LoadBalancing:** 
+* **LoadBalancing:** 
 We have used services of type load balancer which randomly redirects the request to any one of the pods running inside the deployments. We have 4 deployments one each for the three microservices and one for the controller which. All three deployments maintain 3 pods.
-**High Availability:**
+* **High Availability:**
 Our system has almost zero downtime as we update our pods using the kubernetes default rolling update strategy. The Kubernetes node makes sure it brings up one node before terminating an existing node.
-**Scalability:**
+* **Scalability:**
 We can easily scale our application by incrementing the no.of pods in each deployment by running kuberenetes commands to increase the number of replicas.
-**Fault Tolerance:**
+* **Fault Tolerance:**
 Kuberenetes deployments ensure that at any point of time in application state 3 replicas of each of our microservices and controller is maintained.
 
 ## Steps to deploy System
+
+**Set up Environment**
+Spin up a new instance in the Jetstream. We use docker images for our MySQL, ElasticSearch Cluster, RabbitMQ server.
+We have made a pipeline file which is present in our Releasebranch3 which can be used to set up the above software. Configure a Jenkins build job to run the pipeline file present in Releasebranch3. This would kill existing docker images and spin up new images. 
+
+* Install Kuberenetes cluster and run initial deployment and services:
+You have to now install Kubernetes cluster and run the initial deployment and service yaml files present in each of the microservices branches. This would bring the initial replicas up and running.
 
 ## Evolution
 
