@@ -127,7 +127,7 @@ Things achieved:
 * [Jenkins URL](http://js-170-230.jetstream-cloud.org:8080/login?from=%2F)
 * [RabbitMQ Management Console](http://js-170-230.jetstream-cloud.org:15672/)
 * [ZeusTube](http://js-170-230.jetstream-cloud.org:30009/)
-* [ZeusTube Website Demo Video](https://www.youtube.com/watch?v=EKs7HZsVyzA&feature=youtu.be)
+* [ZeusTube Website Demo](https://www.youtube.com/watch?v=EKs7HZsVyzA&feature=youtu.be)
 * [CI/CD Demo](https://www.youtube.com/watch?v=u1nUsIOf2pI&feature=youtu.be)
 * [DockerHub Repository](https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=aravindbharatha&starCount=0)
 
