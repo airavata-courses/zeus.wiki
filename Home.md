@@ -6,4 +6,4 @@ Project Wiki for Zeus Team.
 * [Assignment1](https://github.com/airavata-courses/zeus/wiki/Assignment1)
 * [Assignment2](https://github.com/airavata-courses/zeus/wiki/Assignment-2)
 * [Assignment3](https://github.com/airavata-courses/zeus/wiki/Assignment-3)
-* [Assignment4](https://github.com/airavata-courses/zeus/wiki/Assignment-4)
+* [Assignment4](https://github.com/airavata-courses/zeus/wiki/Final-Project)
